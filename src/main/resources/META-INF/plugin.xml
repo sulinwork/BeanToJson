@@ -8,13 +8,12 @@
     <name>BeanToJson</name>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor url="https://www.yourcompany.com">YourCompany</vendor>
+    <vendor url="https://www.yourcompany.com">Sulin</vendor>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/best-practices-for-listing.html#plugin-description -->
     <description><![CDATA[
-        Enter short description for your plugin here.<br>
-        <em>most HTML tags may be used</em>
+        Idea插件支持BeanToJson和BeanToJsonSchema<br>
     ]]></description>
 
     <!-- Product and plugin compatibility requirements.
@@ -31,12 +30,6 @@
                            isLogByDefault="true"/>
     </extensions>
     <actions>
-
-        <group id="Java2JsonMenu" text="Bean2Json" popup="true">
-            <add-to-group group-id="ToolsMenu" anchor="last"/>
-<!--            <action class="com.linsage.menu.ToggleCommentAction" id="menu_comment" text="Toggle Comment" icon="AllIcons.Actions.Checked"  />-->
-            <action class="com.sulin.code.beantojson.action.BeanToJson" id="menu_sponsor" text="Sponsor Lin" />
-        </group>
         <action id="BeanToJson" class="com.sulin.code.beantojson.action.BeanToJson" text="BeanToJson"
                 description="Java bean convert to json">
             <add-to-group group-id="EditorPopupMenu" anchor="first"/>
